@@ -1,0 +1,104 @@
+@import "tailwindcss";
+@plugin "tailwindcss-animate";
+
+/*
+ * Logo real monocromático (vector sin paleta) de Olimé Advanced Beauty Lab:
+ * un remolino/espiral dibujado a mano + wordmark caligráfico "Olimé" +
+ * tagline sans-serif limpio. Sin color de marca heredado del logo — la
+ * paleta se deriva del concepto del negocio (laboratorio de belleza
+ * boutique, no spa genérico rosa-pastel ni consultorio clínico-frío):
+ * verde botella profundo (frascos de apotecario, skincare "clean"),
+ * oro mate (acabado "advanced"/premium) sobre porcelana cálida — nunca el
+ * default crema+serif+terracota.
+ */
+:root {
+  --header-h: 88px;
+  --ink: #1f3b32; /* verde botella profundo — texto, encabezados, estructura */
+  --ink-foreground: #f8f2ea;
+  --primary: #a8823d; /* oro mate — CTAs, enlaces, motivo vivo */
+  --primary-foreground: #2a2014;
+  --secondary: #6e6b5e; /* gris-oliva apagado — chrome secundario */
+  --secondary-foreground: #f8f2ea;
+  --background: #faf4f0; /* porcelana cálida, no crema-papel */
+  --surface: #ffffff;
+  --foreground: #1f3b32;
+  --muted: #f0e2d8;
+  --muted-foreground: #7a6f68;
+  --border: #e6d7c9;
+  --accent: #c06b52; /* arcilla-rosada, uso mínimo reservado (avisos/promoción) */
+  --accent-foreground: #faf4f0;
+}
+
+@theme inline {
+  --font-sans: var(--font-body);
+  --font-heading: var(--font-display);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-ink: var(--ink);
+  --color-ink-foreground: var(--ink-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+}
+
+/* `--font-sans` en `@theme` no basta en Tailwind v4 para que el body use
+   esa fuente (bug recurrente del proyecto, confirmado en varios sitios). */
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+  letter-spacing: -0.005em;
+}
+
+/* Tarjeta "halo": una sola esquina con radio grande (eco del gancho
+   asimétrico del remolino real), las otras casi rectas; borde fino +
+   sombra suave tintada de tinta (nunca la sombra gris genérica rgba(0,0,0,.1)
+   del "SaaS-card kit") — distinta de cualquier lenguaje de tarjeta ya usado
+   en otros sitios del proyecto. */
+.card-halo {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px 34px 6px 6px;
+  box-shadow: 0 14px 32px -18px rgba(31, 59, 50, 0.22);
+}
+
+/* Motivo de marca: el remolino real se dibuja con stroke-dashoffset al
+   entrar en viewport (misma técnica que el resto del proyecto, aplicada
+   aquí al <use> del path real del logo); ring/dots respiran en opacidad. */
+@keyframes motif-draw {
+  from { stroke-dashoffset: var(--motif-length, 900); opacity: 0; }
+  to { stroke-dashoffset: 0; opacity: 1; }
+}
+
+@keyframes motif-glow {
+  0%, 100% { opacity: 0.3; }
+  50% { opacity: 1; }
+}
+
+@keyframes panel-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-panel-in {
+  animation: panel-in 380ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
