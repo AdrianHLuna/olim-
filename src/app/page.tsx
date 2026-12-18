@@ -14,7 +14,14 @@ const homeDiseaseIds = ["d-fotoenvejecimiento", "d-ojeras-estructurales", "d-mel
 const homeDiseases = homeDiseaseIds.map((id) => diseaseById.get(id)!).filter(Boolean);
 
 const serviceById = new Map(services.map((s) => [s.id, s]));
-const homeServiceIds = ["sv-toxina-botulinica", "sv-rellenos-acido-hialuronico", "sv-hifu", "sv-biomicroneedling-sqt", "sv-tratamiento-ojeras", "sv-peeling-quimico"];
+const homeServiceIds = [
+  "sv-toxina-botulinica",
+  "sv-filler-rejeunesse",
+  "sv-hifu-full-face",
+  "sv-peeling-cosmelan",
+  "sv-microneedling-exosomas-facial",
+  "sv-ultracav-abdomen-completo",
+];
 const homeServices = homeServiceIds.map((id) => serviceById.get(id)!).filter(Boolean);
 
 const symptomById = new Map(symptoms.map((s) => [s.id, s]));

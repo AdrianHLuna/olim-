@@ -20,7 +20,7 @@ export const symptoms: Symptom[] = [
       { question: "¿A qué edad empiezan a notarse?", answer: "Varía mucho según la genética y la gestualidad de cada persona; algunas las notan desde los 20 años en zonas de mucho movimiento como el entrecejo." },
       { question: "¿El maquillaje las disimula bien?", answer: "Puede atenuarlas visualmente, pero no trata la causa; el tratamiento médico actúa sobre el músculo o la piel, no solo sobre la apariencia superficial." },
     ],
-    relatedConditions: ["d-cronoenvejecimiento", "d-arrugas", "d-envejecimiento-periocular"],
+    relatedConditions: ["d-cronoenvejecimiento", "d-arrugas", "d-envejecimiento-periocular", "d-envejecimiento-perioral"],
     image: "/images/symptoms/lineas-expresion-arrugas.jpeg",
     seo: {
       title: "Líneas de Expresión: Causas y Tratamiento",
@@ -45,7 +45,7 @@ export const symptoms: Symptom[] = [
       { question: "¿La flacidez se puede revertir sin cirugía?", answer: "En muchos casos sí, con tratamientos como HIFU, hilos tensores o bioestimuladores de colágeno, dependiendo del grado y la zona." },
       { question: "¿El ejercicio facial ayuda?", answer: "Puede tonificar la musculatura superficial, pero no sustituye tratamientos médicos dirigidos a la calidad y tensión de la piel." },
     ],
-    relatedConditions: ["d-cronoenvejecimiento", "d-arrugas", "d-laxitud-facial", "d-perdida-volumen-facial"],
+    relatedConditions: ["d-cronoenvejecimiento", "d-arrugas", "d-laxitud-facial", "d-perdida-volumen-facial", "d-elastosis-solar"],
     image: "/images/symptoms/flacidez-facial-perdida-firmeza.jpeg",
     seo: {
       title: "Flacidez Facial: Causas y Tratamiento Sin Cirugía",
@@ -71,7 +71,7 @@ export const symptoms: Symptom[] = [
       { question: "¿Dormir más las quita por completo?", answer: "Puede mejorarlas si el componente es solo de cansancio, pero si hay un componente vascular o estructural de fondo, dormir mejor no las elimina." },
       { question: "¿Qué tratamiento es más efectivo?", answer: "El relleno dirigido con ácido hialurónico suele dar los resultados más notorios cuando hay un componente estructural o vascular marcado." },
     ],
-    relatedConditions: ["d-ojeras-vasculares"],
+    relatedConditions: ["d-ojeras-vasculares", "d-ojeras-pigmentarias"],
     image: "/images/symptoms/ojeras-oscuras-pigmentadas.jpeg",
     seo: {
       title: "Ojeras Oscuras: Causas y Tratamiento",
@@ -145,7 +145,7 @@ export const symptoms: Symptom[] = [
       { question: "¿Todas las manchas se tratan igual?", answer: "No; el melasma, los léntigos solares y las marcas postinflamatorias tienen causas distintas y requieren protocolos específicos, por eso la valoración previa es importante." },
       { question: "¿El protector solar es indispensable durante el tratamiento?", answer: "Sí, es indispensable: sin fotoprotección estricta, las manchas tienden a reaparecer incluso después de un tratamiento exitoso." },
     ],
-    relatedConditions: ["d-fotoenvejecimiento", "d-melasma", "d-lentigos-solares"],
+    relatedConditions: ["d-fotoenvejecimiento", "d-melasma", "d-lentigos-solares", "d-hiperpigmentacion-postinflamatoria", "d-discromias-cutaneas"],
     image: "/images/symptoms/manchas-faciales-hiperpigmentacion.jpeg",
     seo: {
       title: "Manchas Faciales: Causas y Tratamiento",
@@ -171,7 +171,7 @@ export const symptoms: Symptom[] = [
       { question: "¿Se puede tratar el acné activo y las cicatrices al mismo tiempo?", answer: "Generalmente se prioriza primero controlar el acné activo, y una vez estable se avanza hacia el tratamiento específico de las cicatrices residuales." },
       { question: "¿El microneedling es seguro con acné activo?", answer: "Depende del grado de inflamación; la valoración determina si conviene esperar a controlar el brote antes de iniciar el microneedling." },
     ],
-    relatedConditions: ["d-acne-inflamatorio", "d-cicatrices-acne"],
+    relatedConditions: ["d-hiperpigmentacion-postinflamatoria", "d-acne-inflamatorio", "d-seborrea-facial", "d-cicatrices-acne", "d-acne-comedoniano"],
     image: "/images/symptoms/acne-brotes-cicatrices.jpeg",
     seo: {
       title: "Acné y Cicatrices: Tratamiento Integral",
@@ -192,7 +192,7 @@ export const symptoms: Symptom[] = [
       { question: "¿Qué tratamiento da más luminosidad de forma rápida?", answer: "La mesoterapia facial y los skinboosters son de los tratamientos con efecto más notorio en la hidratación y luminosidad de la piel." },
       { question: "¿Es solo un problema de hidratación tópica?", answer: "No siempre; también influye la renovación celular y la calidad estructural de la piel, por lo que tratamientos médicos complementan el cuidado tópico diario." },
     ],
-    relatedConditions: ["d-cronoenvejecimiento", "d-fotoenvejecimiento"],
+    relatedConditions: ["d-cronoenvejecimiento", "d-fotoenvejecimiento", "d-xerosis-cutanea", "d-barrera-cutanea"],
     image: "/images/symptoms/piel-opaca-deshidratada.jpeg",
     seo: {
       title: "Piel Opaca y Deshidratada: Tratamiento",
@@ -214,7 +214,7 @@ export const symptoms: Symptom[] = [
       { question: "¿Qué tratamientos se combinan para armonizar el rostro?", answer: "Suele combinarse rellenos de ácido hialurónico, hilos tensores y HIFU, según el objetivo y la anatomía de cada paciente." },
       { question: "¿Es un procedimiento quirúrgico?", answer: "No necesariamente; en Olimé se abordan principalmente técnicas no quirúrgicas para lograr definición y armonía facial." },
     ],
-    relatedConditions: ["d-laxitud-facial", "d-perdida-volumen-facial", "d-contorno-ovalo-facial", "d-papada"],
+    relatedConditions: ["d-laxitud-facial", "d-perdida-volumen-facial", "d-contorno-ovalo-facial", "d-papada", "d-asimetrias-faciales-labiales"],
     image: "/images/symptoms/armonizacion-facial-definicion.jpeg",
     seo: {
       title: "Armonización Facial: Definición del Rostro",
@@ -236,7 +236,7 @@ export const symptoms: Symptom[] = [
       { question: "¿Los poros se pueden 'cerrar' por completo?", answer: "No se cierran de forma permanente, pero los tratamientos pueden mejorar notablemente su apariencia al mejorar la firmeza y textura de la piel circundante." },
       { question: "¿Qué tratamiento ayuda más con esto?", answer: "El biomicroneedling con espículas SQT y el peeling químico suelen dar buenos resultados en la mejora de la textura y el aspecto de los poros." },
     ],
-    relatedConditions: ["d-fotoenvejecimiento", "d-acne-inflamatorio"],
+    relatedConditions: ["d-fotoenvejecimiento", "d-acne-inflamatorio", "d-dilatacion-poros", "d-acne-comedoniano"],
     image: "/images/symptoms/poros-dilatados.jpeg",
     seo: {
       title: "Poros Dilatados: Cómo Mejorar su Apariencia",
@@ -258,7 +258,7 @@ export const symptoms: Symptom[] = [
       { question: "¿El relleno de labios se ve natural?", answer: "Cuando se dosifica con técnica médica y respetando la anatomía individual, el objetivo es realzar la proporción natural del labio, no cambiar su forma por completo." },
       { question: "¿Cuánto dura el relleno labial?", answer: "En promedio entre 6 y 12 meses, dependiendo del producto utilizado y del metabolismo de cada paciente." },
     ],
-    relatedConditions: ["d-perdida-volumen-facial"],
+    relatedConditions: ["d-perdida-volumen-facial", "d-hipotrofia-labial", "d-asimetrias-faciales-labiales"],
     image: "/images/symptoms/perdida-volumen-labial.jpeg",
     seo: {
       title: "Pérdida de Volumen Labial: Tratamiento",
@@ -301,7 +301,7 @@ export const symptoms: Symptom[] = [
       { question: "¿Estos tratamientos sustituyen la dieta y el ejercicio?", answer: "No; están diseñados para depósitos de grasa localizada resistentes, no como método de pérdida de peso general, que siempre depende de hábitos de vida saludables." },
       { question: "¿Cuántas zonas se pueden tratar a la vez?", answer: "Se define según la valoración individual, priorizando la seguridad y los objetivos realistas de cada paciente." },
     ],
-    relatedConditions: ["d-celulitis"],
+    relatedConditions: ["d-celulitis", "d-adiposidad-corporal"],
     image: "/images/symptoms/grasa-localizada-corporal.jpeg",
     seo: {
       title: "Grasa Localizada Corporal: Tratamiento",
@@ -323,7 +323,7 @@ export const symptoms: Symptom[] = [
       { question: "¿El ejercicio elimina la celulitis?", answer: "El ejercicio mejora la circulación y el tono muscular, pero no elimina por completo la celulitis porque su origen incluye factores estructurales y hormonales." },
       { question: "¿Qué tan seguido se necesita el tratamiento?", answer: "Suele requerir un plan de mantenimiento periódico para sostener los resultados a lo largo del tiempo." },
     ],
-    relatedConditions: ["d-celulitis"],
+    relatedConditions: ["d-celulitis", "d-laxitud-corporal"],
     image: "/images/symptoms/flacidez-corporal-celulitis.jpeg",
     seo: {
       title: "Flacidez Corporal y Celulitis: Tratamiento",
@@ -344,7 +344,7 @@ export const symptoms: Symptom[] = [
       { question: "¿Qué tratamiento mejora más la textura en general?", answer: "El biomicroneedling con espículas SQT y el peeling químico son de los tratamientos más efectivos para mejorar la textura general de la piel." },
       { question: "¿Es necesario combinar varios procedimientos?", answer: "Con frecuencia sí; un plan combinado y escalonado suele dar mejores resultados que un solo tratamiento aislado." },
     ],
-    relatedConditions: ["d-fotoenvejecimiento", "d-melasma", "d-acne-inflamatorio", "d-cicatrices-acne"],
+    relatedConditions: ["d-fotoenvejecimiento", "d-melasma", "d-acne-inflamatorio", "d-cicatrices-acne", "d-elastosis-solar", "d-discromias-cutaneas", "d-barrera-cutanea", "d-textura-cutanea"],
     image: "/images/symptoms/textura-irregular-piel.jpeg",
     seo: {
       title: "Textura Irregular de la Piel: Tratamiento",
